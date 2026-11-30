@@ -3,7 +3,6 @@ defmodule Emojix.DataLoader do
 
   require Logger
 
-  require IEx
   alias Mint.HTTP
 
   @emoji_version "15.2.0"
